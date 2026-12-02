@@ -406,6 +406,11 @@ ol {
   cursor: pointer;
   animation: rise 0.45s both;
 }
+.card:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 8px;
+  border-radius: var(--radius);
+}
 @keyframes rise {
   from {
     opacity: 0;
@@ -423,6 +428,9 @@ ol {
 }
 .card:hover .thumb {
   transform: translateY(-6px);
+}
+.card:hover h3 {
+  color: var(--accent);
 }
 .thumb img {
   width: 100%;
@@ -515,6 +523,27 @@ ol {
 .art-bars {
   background: linear-gradient(#fff, #fff) 66% 100% / 24% 46% no-repeat;
 }
+.art-sql::before,
+.art-sql::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: 52%;
+  height: 22%;
+  transform: translateX(-50%);
+  border: 3px solid #eef1f4;
+  border-radius: 50%;
+}
+.art-sql::before {
+  top: 24%;
+  box-shadow: 0 54px 0 -3px #0e1116, 0 54px 0 0 #eef1f4;
+  background: linear-gradient(90deg, var(--accent) 0 32%, transparent 32%);
+}
+.art-sql::after {
+  top: 51%;
+  border-top-color: transparent;
+  border-bottom-color: #eef1f4;
+}
 .thumb .label {
   position: absolute;
   left: 20px;
@@ -542,7 +571,9 @@ ol {
   font-weight: 500;
   color: var(--muted);
 }
-.card p {
+.card-description {
+  min-height: 4.8em;
+  margin: 0;
   color: var(--text-2);
 }
 .card .cat {
