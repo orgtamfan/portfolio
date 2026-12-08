@@ -2,6 +2,20 @@ import { useEffect, useState } from 'react'
 
 const projects = [
   {
+    name: 'SoundSense — Environmental Sound Classification',
+    description:
+      'An environmental sound classification project using PyTorch and ESC-50, exploring custom CNNs and PANNs CNN14 transfer learning with FastAPI and Streamlit.',
+    technologies: 'Python | PyTorch | PANNs CNN14 | FastAPI | Streamlit',
+    url: 'https://github.com/orgtamfan/SoundSense',
+  },
+  {
+    name: 'Text-to-SQL Agent',
+    description:
+      'Text-to-SQL agent with schema pruning, self-correction, and ablation evaluation on Spider (73% execution accuracy, 100% unsafe queries blocked).',
+    technologies: 'Python | LLM Agent | SQL | Evaluation',
+    url: 'https://github.com/orgtamfan/text-to-sql',
+  },
+  {
     name: 'BS-RoFormer Music Source Separation',
     description:
       'Training, validation, and inference workflows for a Band-Split RoFormer music source-separation model, configured for experiments with the MUSDB18 dataset.',
