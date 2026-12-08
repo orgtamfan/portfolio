@@ -9,10 +9,10 @@ const projects = [
     url: 'https://github.com/orgtamfan/Music_Source_Separation-BS_RoFormer',
   },
   {
-    name: 'Waste Image Classifier & Detection',
+    name: 'Bottle Material Classification',
     description:
-      'Computer vision project with MobileNetV2 transfer learning and YOLO object detection. Supports static 11-category classification and real-time webcam material detection with bounding boxes.',
-    technologies: 'Python | TensorFlow | YOLO | OpenCV | MobileNetV2',
+      'A Windows webcam application for detecting and classifying bottles and containers by material using an Ultralytics YOLO object-detection model across 4 classes (aluminium, glass, hdpe, plastic).',
+    technologies: 'Python | YOLO | Ultralytics | OpenCV | Computer Vision',
     url: 'https://github.com/orgtamfan/bottle_waste_classification',
   },
   {
